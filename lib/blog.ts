@@ -3491,6 +3491,91 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "super-guarantee-obligations-when-hiring-contractors-vs-emplo",
+  title: "Super Guarantee Obligations: Contractors vs Employees – What Sole Traders Need to Know",
+  excerpt: "Understanding your superannuation obligations when hiring contractors versus employees is crucial for Australian sole traders. This guide breaks down the key differences and helps you avoid costly compliance mistakes.",
+  date: "November 16, 2026",
+  readTime: "6 min read",
+  category: "Superannuation",
+  tags: ["superannuation", "contractors", "employees", "super guarantee", "compliance", "sole traders"],
+  content: [
+    {
+      heading: "The Core Difference: Super Guarantee and Who Pays It",
+      body: "As an Australian sole trader, one of your most important obligations is understanding when you need to pay superannuation guarantee contributions. The key distinction is simple: you must pay super for employees, but generally not for contractors. However, misclassifying someone as a contractor when they should be an employee can result in serious penalties from the ATO. For the 2025-26 tax year, the superannuation guarantee rate is 11.5% of ordinary time earnings (with the rate scheduled to increase to 12% from 1 July 2026)."
+    },
+    {
+      heading: "When You Must Pay Super Guarantee",
+      body: "Super guarantee is mandatory for employees earning $11,800 or more per financial year. This threshold applies regardless of whether the employee works full-time, part-time, or casually. The 11.5% contribution must be paid into the employee's chosen superannuation fund by the superannuation guarantee payment deadline (typically the same day as your activity statement lodgement).",
+      list: [
+        "Applies to all employees earning $11,800+ per year",
+        "Calculated at 11.5% of ordinary time earnings (2025-26)",
+        "Must be paid into employee's chosen super fund",
+        "Due by superannuation guarantee payment deadline each quarter",
+        "Penalties apply for late or non-payment"
+      ]
+    },
+    {
+      heading: "Contractors and Super Obligations",
+      body: "When you hire a contractor, you generally have no superannuation obligations toward them. This is one reason contractors often charge higher rates than employees – they're responsible for their own superannuation contributions. However, this only applies if the person genuinely is a contractor. The ATO uses a detailed test to determine employment status, and misclassification is a common audit trigger."
+    },
+    {
+      heading: "How the ATO Determines Contractor vs Employee Status",
+      body: "The ATO doesn't rely on what you call someone or what your agreement says. They look at the actual working relationship. Here are the key factors they consider:",
+      list: [
+        "Control: Does the person control how, when, and where they work?",
+        "Risk: Do they bear the financial risk of their work?",
+        "Integration: Are they integrated into your business operations?",
+        "Provision of tools: Do they provide their own equipment and tools?",
+        "Availability: Are they available to work for other clients simultaneously?",
+        "Legality: Is the arrangement legal and compliant?",
+        "Taxation treatment: How have both parties treated the relationship for tax purposes?"
+      ],
+      callout: {
+        type: "warning",
+        text: "If the ATO determines someone you've treated as a contractor should have been an employee, you could face significant back-pay liabilities for super, tax withholding, and penalties. It's worth getting it right from the start."
+      }
+    },
+    {
+      heading: "Super for Your Own Business",
+      body: "As a sole trader, you're not required to pay super to yourself. However, you can make concessional contributions to your own super fund and claim a tax deduction. This is a smart tax strategy many sole traders use. The annual concessional contribution cap for 2025-26 is $27,500. Making contributions to your own super reduces your taxable income and builds retirement savings at the lower super tax rate (15% compared to your marginal tax rate)."
+    },
+    {
+      heading: "Common Pitfalls and How to Avoid Them",
+      body: "Many sole traders make costly mistakes when managing super obligations. Here's how to stay compliant:",
+      list: [
+        "Don't assume someone is a contractor just because they want to be – assess the actual working arrangement",
+        "Keep clear records of super contributions made and payment dates",
+        "Register employees with the ATO and lodge superannuation details correctly",
+        "Review contractor arrangements annually to ensure they remain genuine",
+        "Set aside 11.5% of employee wage costs to cover super contributions",
+        "Use ATO-approved superannuation funds only",
+        "Understand that hiring 'off the books' creates serious legal and financial risks"
+      ]
+    },
+    {
+      heading: "Planning Your Hiring Strategy",
+      body: "When deciding whether to hire employees or contractors, consider the total cost of employment, not just wages. Super guarantee at 11.5% is just one component. You'll also need to manage PAYG withholding, workers' compensation, and potentially payroll tax (depending on your turnover). Many sole traders start with contractors to minimize administrative burden, then transition to employees as their business grows and they can absorb the additional compliance costs."
+    },
+    {
+      callout: {
+        type: "tip",
+        text: "Use the ATO's Employment Status Tool (available on the ATO website) if you're unsure whether someone should be classified as a contractor or employee. It guides you through the assessment process and can help protect you if challenged by the ATO."
+      }
+    },
+    {
+      heading: "Key Takeaways",
+      list: [
+        "Pay super for employees earning $11,800+; not required for genuine contractors",
+        "The 2025-26 super guarantee rate is 11.5% of ordinary time earnings",
+        "Misclassifying employees as contractors is a serious compliance risk",
+        "The ATO assesses employment status based on the actual working relationship",
+        "Consider the full cost of employment, including super, when budgeting for staff",
+        "Make concessional contributions to your own super to reduce taxable income"
+      ]
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
