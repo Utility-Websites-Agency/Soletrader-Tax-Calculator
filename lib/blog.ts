@@ -3576,6 +3576,110 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "super-guarantee-obligations-when-hiring-contractors-vs-emplo",
+  title: "Super Guarantee Obligations: Contractors vs Employees – What You Need to Know",
+  excerpt: "Understanding your super guarantee obligations is crucial when hiring workers. Learn the key differences between contractors and employees, and avoid costly mistakes.",
+  date: "November 23, 2026",
+  readTime: "6 min read",
+  category: "Superannuation",
+  tags: ["superannuation", "contractors", "employees", "super guarantee", "hiring", "compliance"],
+  content: [
+    {
+      heading: "Why This Matters for Your Business",
+      body: "As an Australian sole trader or small business owner, one of the most important – and commonly misunderstood – obligations is the super guarantee. Getting this wrong can result in penalties, back payments, and legal headaches. This guide breaks down what you need to know when deciding whether to hire contractors or employees, and what your super guarantee obligations actually are."
+    },
+    {
+      heading: "The Key Difference: Contractors vs Employees",
+      body: "The distinction between contractors and employees isn't just about paperwork – it has serious tax and superannuation implications. The way someone is classified determines whether you must contribute to their superannuation, and this can significantly impact your hiring costs.",
+      subheading: "What Makes Someone an Employee?",
+      list: [
+        "They work under a contract of service (employment contract)",
+        "You have the right to direct how, when, and where they work",
+        "You control the tools, equipment, and processes they use",
+        "They receive a regular wage or salary",
+        "You provide leave entitlements (annual, sick, long service)",
+        "They work exclusively or primarily for you",
+        "They're integrated into your business operations"
+      ]
+    },
+    {
+      heading: "Super Guarantee Obligations for Employees",
+      body: "If someone is classified as an employee, you have a legal obligation to contribute to their superannuation fund. For the 2025-26 financial year, the super guarantee rate is 11.5% of their ordinary time earnings (OTE).",
+      table: {
+        headers: ["Financial Year", "Super Guarantee Rate", "What It Covers"],
+        rows: [
+          ["2025-26", "11.5%", "Ordinary time earnings up to the super guarantee earnings cap"],
+          ["Earnings Cap (2025-26)", "$163,500 p.a.", "Super contributions only apply to earnings up to this amount"]
+        ]
+      },
+      callout: {
+        type: "info",
+        text: "The super guarantee is calculated on 'ordinary time earnings', which generally includes wages, salary, and allowances, but excludes bonuses, overtime, and other irregular payments."
+      }
+    },
+    {
+      heading: "Contractors and Super Guarantee",
+      body: "Here's the good news if you're hiring contractors: you have NO super guarantee obligation. Contractors are responsible for their own superannuation arrangements. This is one of the main differences that makes hiring contractors more cost-effective in the short term.",
+      list: [
+        "You don't contribute to their super",
+        "They manage their own superannuation",
+        "You simply pay the agreed contract amount",
+        "No payroll tax or PAYG withholding obligations",
+        "No leave entitlements to manage"
+      ],
+      callout: {
+        type: "warning",
+        text: "Be careful: misclassifying an employee as a contractor to avoid super obligations is illegal. The ATO can impose penalties, and you may be liable for back-paid super contributions plus interest."
+      }
+    },
+    {
+      heading: "How to Calculate Your Super Guarantee Cost",
+      body: "Understanding the actual cost of hiring an employee helps with budgeting. Here's a simple example:",
+      body: "If you hire an employee earning $60,000 per year, your super guarantee contribution would be: $60,000 × 11.5% = $6,900 per year (or $575 per month). This is in addition to their salary – it's an extra cost to your business.",
+      callout: {
+        type: "tip",
+        text: "When comparing the cost of hiring an employee versus a contractor, remember to factor in the super guarantee (11.5%), payroll tax (varies by state), and leave entitlements as additional employment costs."
+      }
+    },
+    {
+      heading: "Common Mistakes to Avoid",
+      list: [
+        "Misclassifying employees as contractors – this is a major ATO red flag",
+        "Forgetting to pay super on bonuses and allowances (unless they're specifically excluded)",
+        "Not paying super on time – contributions are due by the end of the month following the quarter",
+        "Using the wrong superannuation fund or missing contribution deadlines",
+        "Not keeping payroll records – you'll need these for tax purposes and ATO audits"
+      ]
+    },
+    {
+      heading: "What You Need to Do Right Now",
+      body: "If you're currently hiring workers, take these steps to ensure you're complying with your super guarantee obligations:",
+      list: [
+        "Review all current worker arrangements – are they truly contractors or should they be employees?",
+        "Check you're paying into an active superannuation fund for all employees",
+        "Set up a payroll system that calculates and tracks super contributions",
+        "Register with the ATO for PAYG withholding and payroll tax (if applicable)",
+        "Keep detailed records of all payments and super contributions",
+        "Review your charge-out rates to ensure you've factored in employment costs"
+      ],
+      callout: {
+        type: "info",
+        text: "Need help calculating your charge-out rates as a sole trader? Use SoleTraderTax.com.au's calculator to ensure you're pricing your services correctly, accounting for all employment costs including super guarantee obligations."
+      }
+    },
+    {
+      heading: "Key Takeaways",
+      list: [
+        "Employees require a super guarantee contribution of 11.5% of ordinary time earnings (2025-26)",
+        "Contractors require no super guarantee contribution from you",
+        "Misclassifying workers carries serious penalties",
+        "Super contributions must be paid quarterly, by the end of the following month",
+        "Keep detailed payroll records to prove compliance"
+      ]
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
