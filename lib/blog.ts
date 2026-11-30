@@ -3680,6 +3680,92 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "personal-services-income-psi-rules-explained-simply",
+  title: "Personal Services Income (PSI) Rules Explained Simply",
+  excerpt: "Confused about PSI rules? Learn how the ATO's Personal Services Income rules affect your tax as a sole trader and contractor, plus practical tips to stay compliant.",
+  date: "November 30, 2026",
+  readTime: "6 min read",
+  category: "Tax",
+  tags: ["PSI", "sole trader", "contractor", "tax rules", "ATO", "income", "deductions"],
+  content: [
+    {
+      heading: "What is Personal Services Income (PSI)?",
+      body: "Personal Services Income (PSI) is income you earn from providing your personal efforts, skills, and knowledge. If you're a sole trader or contractor, most of your income is likely PSI. The ATO has specific rules about PSI to ensure the tax system is fair and to prevent people from using complex structures to avoid paying tax. Understanding these rules helps you stay compliant and maximise your tax position."
+    },
+    {
+      heading: "Who Does the PSI Rules Apply To?",
+      body: "The PSI rules apply to you if you're earning income from providing personal services. This includes:",
+      list: [
+        "Contractors and consultants",
+        "Sole traders in professional services",
+        "Tradespeople and tradies",
+        "Freelancers and gig workers",
+        "Personal trainers, coaches, and tutors",
+        "Anyone who earns money by providing their own effort or expertise"
+      ]
+    },
+    {
+      heading: "The Three Key PSI Tests",
+      body: "The ATO uses three main tests to determine whether the PSI rules apply to your income and how strictly they affect you. If you fail any of these tests, the PSI rules apply more heavily.",
+      table: {
+        headers: ["Test", "What It Means", "If You Pass"],
+        rows: [
+          ["Genuinely Independent Test", "Are you genuinely independent and not dependent on a single client for income?", "PSI rules apply less strictly"],
+          ["Unrelated Parties Test", "Do you work for clients who are unrelated to you (not family or connected parties)?", "PSI rules apply less strictly"],
+          ["Genuine Business Structure Test", "Do you operate a genuine business with proper structure and organisation?", "PSI rules apply less strictly"]
+        ]
+      }
+    },
+    {
+      heading: "What Happens If You Fail the Tests?",
+      body: "If you fail one or more of the PSI tests, the ATO applies stricter rules to your deductions. The main restriction is the \"50% deduction cap\"—you can only claim deductions up to 50% of your PSI income. This means if you earn $100,000 in PSI, you can claim a maximum of $50,000 in deductions, even if your actual business expenses are higher. However, some expenses are exempt from this cap, including work-related vehicle expenses, clothing and laundry, and certain other items."
+    },
+    {
+      callout: {
+        type: "warning",
+        text: "If you're caught under the PSI rules with the 50% deduction cap, you need to be extra careful with your expense claims. Keep detailed records of everything you spend on your business. Missing out on half your legitimate deductions can significantly increase your tax bill."
+      }
+    },
+    {
+      heading: "Deductions That Aren't Subject to the 50% Cap",
+      body: "Even if the PSI rules apply and you're subject to the 50% deduction cap, certain work-related expenses are exempt from this restriction and can be claimed in full:",
+      list: [
+        "Work-related vehicle expenses (fuel, maintenance, registration for work use)",
+        "Work-related clothing and laundry costs",
+        "Decline in value of tools and equipment",
+        "Work-related travel expenses",
+        "Income protection insurance premiums",
+        "Union fees",
+        "Professional association fees"
+      ]
+    },
+    {
+      heading: "How to Avoid or Minimise the PSI Rules",
+      body: "While you can't escape the PSI rules entirely if you're a sole trader providing services, here are practical steps to ensure you're in the strongest position:",
+      list: [
+        "Diversify your client base—don't rely on one or two major clients",
+        "Operate as a genuine, structured business with proper records and processes",
+        "Charge market rates and negotiate terms like any independent business would",
+        "Use separate business premises if possible, or at least have a dedicated workspace",
+        "Maintain professional indemnity insurance",
+        "Keep detailed records of all business expenses and income",
+        "Document your independence (e.g., ability to refuse work, control your hours)",
+        "Consider your business structure carefully—sometimes a company or partnership might be more beneficial"
+      ]
+    },
+    {
+      heading: "2025-26 Tax Year Tips",
+      body: "For the 2025-26 tax year, make sure you're maximising your position under the PSI rules. Keep detailed records of your expenses from day one. Use our SoleTraderTax.com.au calculator to work out your charge-out rate and ensure you're earning enough to cover your expenses, taxes, and superannuation contributions. Remember that the earlier you understand your PSI position, the better you can plan your business structure and deductions throughout the year."
+    },
+    {
+      callout: {
+        type: "tip",
+        text: "Track your time and expenses in real-time. Use accounting software or spreadsheets to record every business expense as it happens. This makes tax time easier and helps you identify where your money is going, so you can spot cost-saving opportunities."
+      }
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
