@@ -3766,6 +3766,80 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "super-guarantee-obligations-when-hiring-contractors-vs-emplo",
+  title: "Super Guarantee Obligations: Contractors vs Employees – What You Need to Know",
+  excerpt: "As a sole trader or small business owner, understanding your super guarantee obligations is crucial. Learn the key differences between hiring contractors and employees, and how it affects your tax and cash flow.",
+  date: "December 7, 2026",
+  readTime: "6 min read",
+  category: "Superannuation",
+  tags: ["superannuation", "contractors", "employees", "super guarantee", "sole trader", "obligations"],
+  content: [
+    {
+      heading: "Understanding Super Guarantee Basics",
+      body: "If you're a sole trader or small business owner, you've likely heard about the super guarantee. But do you know exactly when you need to contribute to your workers' superannuation? The rules are different depending on whether you hire employees or contractors—and getting it wrong can be costly. As of the 2025-26 tax year, the super guarantee rate is 11.5% of ordinary time earnings. This is the minimum amount you must contribute to an eligible employee's superannuation account."
+    },
+    {
+      heading: "Super Guarantee for Employees",
+      body: "When you hire an employee, you have a legal obligation to pay super guarantee contributions. This applies whether they work full-time, part-time, or on a casual basis (with some exceptions). The contributions are based on their ordinary time earnings—generally their wages before tax. You must make these contributions quarterly to their chosen superannuation fund. Missing these payments can result in penalties from the ATO, so it's essential to factor this cost into your business planning and pricing structure.",
+      list: [
+        "Must contribute 11.5% of ordinary time earnings (2025-26 rate)",
+        "Applies to all employees earning $11,500 or more per year",
+        "Contributions must be made quarterly",
+        "Employer contributions are tax-deductible",
+        "Failure to pay incurs penalties and interest"
+      ]
+    },
+    {
+      heading: "Super Guarantee for Contractors",
+      body: "Here's where it gets simpler: you do NOT need to pay super guarantee contributions to independent contractors. Contractors are responsible for managing their own superannuation. This is one of the key cost differences between hiring contractors and employees. When you engage a contractor, you pay them an agreed fee for their work, and they handle their own tax, super, and business expenses. This flexibility is often why sole traders choose to use contractors, particularly for specialized or short-term work."
+    },
+    {
+      heading: "Key Differences at a Glance",
+      table: {
+        headers: ["Aspect", "Employees", "Contractors"],
+        rows: [
+          ["Super Guarantee Required", "Yes – 11.5% (2025-26)", "No"],
+          ["Tax Withholding", "Yes – PAYG tax", "No – they invoice you"],
+          ["Employment Terms", "Ongoing employment relationship", "Independent engagement"],
+          ["Cost Predictability", "Fixed (% of wages)", "Variable (agreed fee)"],
+          ["ATO Compliance", "Quarterly super payments", "No super obligations"],
+          ["Tax Deductibility", "Yes (super contributions)", "Yes (invoice amount)"]
+        ]
+      }
+    },
+    {
+      heading: "Calculating Your Super Guarantee Cost",
+      body: "When budgeting for employees, don't forget to include super guarantee costs in your charge-out rates and pricing. If you charge clients $100 per hour for your work and want to hire an employee at the same rate, you'll need to cover their super on top. This means your actual cost is higher than the hourly wage you're paying. For example, if you pay an employee $50,000 per year, you'll need to contribute an additional $5,750 in super (11.5%). Factor this into your pricing strategy to maintain your profit margins and cash flow.",
+      callout: {
+        type: "tip",
+        text: "Use our SoleTraderTax.com.au charge-out rate calculator to factor in super guarantee costs and ensure your rates cover all your employment expenses."
+      }
+    },
+    {
+      heading: "Tax Deductions and Claiming Super",
+      body: "Good news: super guarantee contributions you pay for employees are tax-deductible business expenses. You can claim them in the year you make the contributions, which reduces your taxable income. Keep records of all super payments for your tax return. Contractor payments are also deductible, but remember you're not paying super on those amounts—you're simply paying their invoice. Both approaches have tax benefits, so your choice should be based on your business needs rather than tax alone."
+    },
+    {
+      heading: "Common Pitfalls to Avoid",
+      list: [
+        "Misclassifying employees as contractors to avoid super obligations (this is illegal and the ATO actively investigates)",
+        "Forgetting to include super in your cash flow forecasts when hiring employees",
+        "Not paying super on time (the ATO charges penalties and superannuation guarantee charge interest)",
+        "Underestimating super costs when pricing your services or calculating charge-out rates",
+        "Assuming all contractor relationships mean no super obligations (some arrangements may still be deemed employment)"
+      ],
+      callout: {
+        type: "warning",
+        text: "If the ATO determines you've incorrectly classified an employee as a contractor, you could face significant back-payment obligations, penalties, and interest. When in doubt, seek professional advice."
+      }
+    },
+    {
+      heading: "Planning Your Hiring Strategy",
+      body: "Whether you hire employees or contractors depends on your business needs, budget, and growth plans. Employees give you more control, consistency, and ongoing commitment, but they come with higher costs including super guarantee contributions. Contractors offer flexibility and cost predictability but require clear contracts and independent arrangement. When making this decision, factor in all costs—not just wages, but also super, tax withholding, leave entitlements, and workers' compensation insurance for employees. Use these insights along with your business plan to make the right choice for your sole trader or small business operation. And remember, your charge-out rates need to cover all these costs to keep your business profitable."
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
