@@ -3922,6 +3922,109 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "personal-services-income-psi-rules-explained-simply",
+  title: "Personal Services Income (PSI) Rules Explained Simply",
+  excerpt: "Confused about PSI rules? We break down the ATO's Personal Services Income rules for sole traders and contractors in plain English, so you know exactly where you stand.",
+  date: "December 21, 2026",
+  readTime: "6 min read",
+  category: "Tax",
+  tags: ["PSI", "sole trader", "contractor", "ATO", "tax rules", "2025-26"],
+  content: [
+    {
+      heading: "What is Personal Services Income (PSI)?",
+      body: "Personal Services Income (PSI) is income you earn as a sole trader or contractor by providing your personal skills, labour, or expertise. Think of it as money you earn by working—whether that's consulting, contracting, freelancing, or running your own service-based business.\n\nThe ATO treats PSI differently from other business income because it's income derived from your personal efforts rather than from capital investments or selling products. Understanding PSI rules is crucial because they affect how much tax you pay and what deductions you can claim."
+    },
+    {
+      heading: "Who Does the PSI Rules Apply To?",
+      body: "The PSI rules apply to you if you're a sole trader or contractor earning income primarily from providing personal services. This includes:",
+      list: [
+        "Consultants and contractors in IT, marketing, finance, or HR",
+        "Tradespeople like plumbers, electricians, and builders",
+        "Personal trainers, coaches, and therapists",
+        "Writers, designers, and creative professionals",
+        "Tax agents, accountants, and legal professionals",
+        "Anyone else earning income from their own efforts and expertise"
+      ]
+    },
+    {
+      heading: "The Four-Part PSI Test",
+      body: "The ATO uses a four-part test to determine whether income is classified as PSI. If your income fails any of these tests, it's treated as PSI and additional rules apply. Here's what the ATO looks at:",
+      list: [
+        "Genuinely independent contractor status—are you truly running your own business or working like an employee?",
+        "Income not related to the results of your work—are clients paying you based on outcomes or your personal effort?",
+        "Income not based on assets or use of property—is the income from your skills rather than equipment or property you own?",
+        "Income not from business of selling things—are you providing services, not selling products?"
+      ]
+    },
+    {
+      heading: "What Happens If the PSI Rules Apply to You?",
+      body: "If your income is classified as PSI under the four-part test, the ATO applies additional restrictions on the deductions you can claim. This is where many sole traders get caught out.",
+      callout: {
+        type: "warning",
+        text: "If PSI rules apply, you can only claim deductions that are directly connected to earning your income. Many common deductions—like a portion of home office expenses or general business costs—may be restricted or disallowed."
+      },
+      list: [
+        "You cannot claim a deduction for personal expenses, even if they're work-related",
+        "Deductions must be specifically incurred in earning your PSI",
+        "You cannot claim apportionment of costs (like rent or utilities) unless they're wholly and exclusively for business purposes",
+        "Entertainment and meal expenses face stricter rules",
+        "Vehicle expenses must be directly tied to earning your income"
+      ]
+    },
+    {
+      heading: "PSI Deductions vs. Regular Business Deductions",
+      body: "Understanding the difference between PSI deductions and standard business deductions is essential for getting your tax right.",
+      table: {
+        headers: ["Expense Type", "Regular Business", "PSI Rules"],
+        rows: [
+          ["Home office (apportionment)", "Generally allowed", "Restricted—only if wholly used for PSI"],
+          ["Professional fees", "Allowed", "Allowed"],
+          ["Tools and equipment", "Allowed", "Allowed if directly used"],
+          ["Car expenses", "Allowed (business portion)", "Only if directly earning income"],
+          ["Meals and entertainment", "50% deductible", "Stricter—only direct work-related"],
+          ["Subscriptions and memberships", "Allowed", "Only if directly income-producing"],
+          ["Training and education", "Generally allowed", "Only if directly related to current income"]
+        ]
+      }
+    },
+    {
+      heading: "How to Know If PSI Rules Apply to You",
+      body: "The easiest way to determine if PSI rules apply is to ask yourself these questions:",
+      list: [
+        "Do I work for one or a few regular clients who could replace me with an employee?",
+        "Am I paid based on my personal effort rather than delivering specific results?",
+        "Do my clients exercise significant control over how I do my work?",
+        "Am I not genuinely independent in how I operate my business?",
+        "Am I not making a profit from capital or assets I own?"
+      ],
+      callout: {
+        type: "info",
+        text: "If you answered 'yes' to most of these questions, PSI rules likely apply to you. It's worth getting professional advice from a tax accountant to be certain."
+      }
+    },
+    {
+      heading: "2025-26 Tax Year Tips for PSI Earners",
+      body: "Here's how to minimise tax and stay compliant in the 2025-26 tax year:",
+      list: [
+        "Keep meticulous records of all expenses and their direct connection to earning PSI",
+        "Only claim deductions that genuinely relate to your personal services income",
+        "Avoid claiming apportioned home office or vehicle expenses unless they're wholly for business",
+        "Track client relationships and payment structures to demonstrate independence",
+        "Consider whether restructuring your business could change your PSI classification",
+        "Get professional advice—it's worth the cost to ensure you're claiming everything you're legally entitled to claim"
+      ]
+    },
+    {
+      heading: "Final Thoughts",
+      body: "PSI rules can seem complicated, but the core principle is simple: if the ATO classifies your income as Personal Services Income, you can only claim deductions directly connected to earning that income. The key is understanding whether these rules apply to you in the first place.\n\nIf you're unsure, it's worth consulting a tax professional. Getting it right means more money in your pocket come tax time—and fewer worries about ATO compliance. Use our sole trader tax and charge-out rate calculator to plan your tax position for the 2025-26 year.",
+      callout: {
+        type: "tip",
+        text: "Document everything. The stronger your records showing direct connection between expenses and income, the safer your tax position."
+      }
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
