@@ -4025,6 +4025,107 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "personal-services-income-psi-rules-explained-simply",
+  title: "Personal Services Income (PSI) Rules Explained Simply",
+  excerpt: "Confused about PSI rules? Learn how the ATO's Personal Services Income rules affect your tax as a contractor or sole trader, and find out if you need to apply the special rules.",
+  date: "December 28, 2026",
+  readTime: "6 min read",
+  category: "Tax",
+  tags: ["PSI", "Personal Services Income", "Contractors", "Tax Rules", "ATO", "Sole Traders"],
+  content: [
+    {
+      heading: "What is Personal Services Income (PSI)?",
+      body: "Personal Services Income is income you earn from providing your personal labour or services. If you're a sole trader or contractor who sells your skills and time directly to clients, you're likely earning PSI. The ATO has specific rules about how PSI is taxed, and understanding these rules can save you money and keep you compliant."
+    },
+    {
+      heading: "Who Does the PSI Rules Apply To?",
+      body: "The PSI rules apply to individuals who derive income from their personal efforts—think consultants, tradies, IT contractors, writers, designers, and similar service providers. However, not everyone needs to follow the PSI rules. If you meet certain conditions, you can be exempt from them entirely.",
+      list: [
+        "Contractors and sole traders providing personal services",
+        "Consultants and professional advisors",
+        "Tradies and service providers",
+        "Creative professionals (writers, designers, photographers)",
+        "Anyone earning more than $1 from personal effort"
+      ]
+    },
+    {
+      heading: "PSI Exemption Thresholds",
+      body: "The ATO allows exemptions from PSI rules if you meet specific income thresholds. For the 2025-26 tax year, you're automatically exempt if your PSI income falls below the threshold, or if less than 80% of your assessable income is PSI.",
+      table: {
+        headers: ["Exemption Type", "Threshold 2025-26", "Your Requirement"],
+        rows: [
+          ["Gross PSI income", "Less than $20,000", "Automatically exempt"],
+          ["PSI as percentage of total income", "Less than 80%", "Automatically exempt"],
+          ["Entity has employees", "More than one employee", "May be exempt"]
+        ]
+      }
+    },
+    {
+      heading: "What Happens If You Don't Qualify for Exemption?",
+      body: "If you don't meet the exemption thresholds, you must apply the PSI rules. This means the ATO will scrutinise whether your deductions are genuinely business-related and not just personal. The good news is that legitimate business expenses are still deductible—the PSI rules just apply stricter tests to ensure claims are genuine.",
+      callout: {
+        type: "warning",
+        text: "If you're caught claiming personal expenses as business deductions under PSI rules, the ATO can deny the deduction and issue penalties. Keep clear records of all expenses."
+      }
+    },
+    {
+      heading: "Deductions Under PSI Rules",
+      body: "When PSI rules apply, you can still claim legitimate business expenses, but they must pass stricter tests. The ATO uses the 'alienation of income' principle—essentially, is the expense genuinely needed to produce your income, or is it a personal expense you're trying to write off?",
+      list: [
+        "Office supplies and software directly used for client work",
+        "Professional development and training courses",
+        "Vehicle expenses (if used for client travel)",
+        "Home office expenses (apportioned to business use)",
+        "Professional memberships and subscriptions",
+        "Client entertainment and meals (within limits)",
+        "Tools and equipment for your trade",
+        "Subscriptions to industry publications"
+      ]
+    },
+    {
+      heading: "Common PSI Deduction Mistakes to Avoid",
+      body: "Many contractors and sole traders accidentally breach PSI rules by claiming expenses that the ATO considers personal. Here are the most common mistakes:",
+      list: [
+        "Claiming your entire home office when you only use one room",
+        "Deducting private vehicle use as 100% business",
+        "Claiming gym memberships or health expenses as 'business entertainment'",
+        "Writing off personal meals and entertainment as client entertainment",
+        "Deducting clothes and grooming expenses",
+        "Claiming education that improves general skills rather than specific income-producing skills"
+      ]
+    },
+    {
+      heading: "How to Stay Compliant with PSI Rules",
+      body: "The best way to avoid PSI issues is to keep meticulous records and think about whether each expense genuinely relates to producing your income. Here's your action plan:",
+      list: [
+        "Keep separate bank accounts for business and personal expenses",
+        "Document every business expense with receipts and explanations",
+        "Use accounting software or spreadsheets to track deductions by category",
+        "Calculate home office expenses using the ATO's reasonable apportionment method",
+        "Keep a diary of business kilometres if claiming vehicle expenses",
+        "Review your deductions annually and remove anything questionable",
+        "Consider using SoleTraderTax.com.au's calculator to benchmark your charge-out rate and income"
+      ]
+    },
+    {
+      heading: "Should You Use SoleTraderTax Calculator?",
+      body: "Understanding your true profit and business viability is crucial when PSI rules apply. Our SoleTraderTax.com.au calculator helps you determine your appropriate charge-out rate, work backwards from your desired profit, and ensure you're covering your genuine business expenses. This data also helps you justify your deductions to the ATO if needed.",
+      callout: {
+        type: "tip",
+        text: "Use our calculator to work out what charge-out rate you need to cover expenses, pay tax on your PSI, and reach your profit target. This gives you confidence in your pricing and helps you understand which expenses are actually necessary."
+      }
+    },
+    {
+      heading: "Key Takeaways",
+      body: "PSI rules don't mean you can't claim business expenses—they just mean the ATO will assess those expenses against a 'genuine business purpose' test. If you're under the thresholds, you're exempt. If you're not, stay compliant by claiming only genuine business expenses and keeping excellent records.",
+      callout: {
+        type: "info",
+        text: "For the 2025-26 tax year, if your gross PSI income is under $20,000 or PSI represents less than 80% of your total income, you're automatically exempt from PSI rules."
+      }
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
